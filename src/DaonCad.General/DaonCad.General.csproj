@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 범용 CAD 기능 (도면·문자·치수·도형·수정·도구). DaonCad.dll이 DaonCad.*.dll 모듈로 불러온다. -->
+  <PropertyGroup>
+    <RootNamespace>DaonCad.General</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DaonCad.Core\DaonCad.Core.csproj" Private="false" />
+    <EmbeddedResource Include="Resources\std_layers.tsv" LogicalName="DaonCad.std_layers.tsv" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+</Project>

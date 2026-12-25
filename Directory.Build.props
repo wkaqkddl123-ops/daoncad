@@ -1,0 +1,59 @@
+<Project>
+  <!--
+    다온CAD 공통 빌드 설정
+      net48           → AutoCAD 2022~2024 (R24.1~R24.3)
+      net8.0-windows  → AutoCAD 2025~2026 (R25.0~R25.1)
+      net10.0-windows → AutoCAD 2027      (R26.0)
+  -->
+  <PropertyGroup>
+    <TargetFrameworks>net48;net8.0-windows;net10.0-windows</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Company>다온</Company>
+    <Product>다온CAD</Product>
+    <Version>0.1.0</Version>
+    <NoWarn>$(NoWarn);MSB3277;NU1701;NU1900;NU1901;NU1902;NU1903;NU1904</NoWarn>
+    <NuGetAudit>false</NuGetAudit>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <CodePage>65001</CodePage>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <PathMap>$(MSBuildThisFileDirectory)=/src/</PathMap>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <PackageReference Include="AutoCAD.NET" Version="24.1.51000" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0-windows'">
+    <PackageReference Include="AutoCAD.NET" Version="25.0.1" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows'">
+    <PackageReference Include="AutoCAD.NET" Version="26.0.0" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <!-- Autodesk API는 AutoCAD 설치본이 제공한다. 참조 DLL을 플러그인 산출물에 복사하지 않는다. -->
+  <ItemGroup>
+    <Reference Update="AcMgd"><Private>false</Private></Reference>
+    <Reference Update="AcDbMgd"><Private>false</Private></Reference>
+    <Reference Update="AcCoreMgd"><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- NuGet/빌드 설정 변경으로 Autodesk API DLL이 Copy Local 대상이 되면 즉시 빌드를 중단한다. -->
+  <Target Name="RejectAutodeskApiCopyLocal" BeforeTargets="CopyFilesMarkedCopyLocal">
+    <ItemGroup>
+      <_ForbiddenAutodeskApiCopyLocal Include="@(ReferenceCopyLocalPaths)"
+        Condition="$([System.String]::Copy('%(ReferenceCopyLocalPaths.Filename)').ToLowerInvariant()) == 'acmgd' Or
+                   $([System.String]::Copy('%(ReferenceCopyLocalPaths.Filename)').ToLowerInvariant()) == 'acdbmgd' Or
+                   $([System.String]::Copy('%(ReferenceCopyLocalPaths.Filename)').ToLowerInvariant()) == 'accoremgd'" />
+    </ItemGroup>
+    <Error Condition="'@(_ForbiddenAutodeskApiCopyLocal)' != ''"
+      Text="Autodesk API DLL은 플러그인 출력물에 복사할 수 없습니다: @(_ForbiddenAutodeskApiCopyLocal). AutoCAD 설치본을 사용하고 Copy Local=False를 유지하십시오." />
+  </Target>
+</Project>

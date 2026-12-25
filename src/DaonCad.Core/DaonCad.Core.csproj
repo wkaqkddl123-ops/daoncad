@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>DaonCad.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\commands.tsv" LogicalName="DaonCad.commands.tsv" />
+  </ItemGroup>
+  <!-- 오픈소스 기하/도면 라이브러리 (개발 복사본 시험 도입)
+       Clipper2 2.0.0        : Boost 1.0, netstandard2.0      - 폴리곤 오프셋/불리언
+       NetTopologySuite 2.6  : BSD-3-Clause, netstandard2.0/2.1 - 술어/버퍼/델로네
+       ACadSharp 3.8.35      : MIT, net48/ns2.0/2.1/net8/net10 - DXF·DWG 입출력 -->
+  <ItemGroup>
+    <PackageReference Include="Clipper2" Version="2.0.0" />
+    <PackageReference Include="NetTopologySuite" Version="2.6.0" />
+    <PackageReference Include="ACadSharp" Version="3.8.35" />
+  </ItemGroup>
+  <!-- net48 어셈블리 참조 -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,134 @@
+분야	공종	레이어	색상	선종류	선가중치	플롯	설명
+공통	문자·치수	G-ANNO-TEXT	7	Continuous	0.18		일반 문자
+공통	문자·치수	G-ANNO-TITL	3	Continuous	0.35		도면 제목·표제 문자
+공통	문자·치수	G-ANNO-DIMS	2	Continuous	0.13		치수
+공통	문자·치수	G-ANNO-LEAD	2	Continuous	0.13		지시선·인출선
+공통	문자·치수	G-ANNO-NOTE	7	Continuous	0.18		주기·비고
+공통	문자·치수	G-ANNO-SYMB	4	Continuous	0.18		기호·방위표
+공통	문자·치수	G-ANNO-HTCH	8	Continuous	0.09		일반 해치
+공통	도곽·표	G-SHET-BRDR	7	Continuous	0.50		도곽 테두리
+공통	도곽·표	G-SHET-TTLB	7	Continuous	0.25		표제란
+공통	도곽·표	G-SHET-TABL	7	Continuous	0.18		표·집계표
+공통	도곽·표	G-SHET-LEGN	7	Continuous	0.18		범례
+공통	도곽·표	G-SHET-REVS	1	Continuous	0.18		수정 구름·수정 표시
+공통	도곽·표	G-SHET-MTCH	6	PHANTOM	0.35		도면 접합선
+공통	도곽·표	G-SHET-GRID	8	Continuous	0.09		좌표 그리드·격자
+공통	작업용	G-WORK-NPLT	6	Continuous		X	비출력 보조선
+공통	작업용	G-WORK-VPRT	8	Continuous		X	뷰포트 경계
+공통	작업용	G-WORK-XREF	8	Continuous			외부참조 삽입
+공통	작업용	G-WORK-CHEK	1	Continuous		X	검토 표시
+측량	기준점	V-CTRL-GNSS	1	Continuous	0.25		위성기준점·통합기준점
+측량	기준점	V-CTRL-TRAV	1	Continuous	0.25		도근점
+측량	기준점	V-CTRL-BMRK	1	Continuous	0.25		수준점(BM)
+측량	기준점	V-CTRL-TEXT	1	Continuous	0.18		기준점 번호·좌표 문자
+측량	측점	V-SURV-POIN	2	Continuous	0.13		측량점(현황 측점)
+측량	측점	V-SURV-ELEV	2	Continuous	0.13		측점 표고 문자
+측량	측점	V-SURV-CODE	8	Continuous	0.09		측점 번호·코드 문자
+측량	지형	V-TOPO-INDX	32	Continuous	0.25		계곡선
+측량	지형	V-TOPO-CONT	33	Continuous	0.13		주곡선
+측량	지형	V-TOPO-INTM	34	DASHED	0.09		간곡선
+측량	지형	V-TOPO-SUPP	34	DOT	0.09		조곡선
+측량	지형	V-TOPO-CTXT	32	Continuous	0.13		등고선 표고 문자
+측량	지형	V-TOPO-SPOT	2	Continuous	0.13		표고점
+측량	지형	V-TOPO-BRKL	6	Continuous	0.13		지성선(브레이크라인)
+측량	지형	V-TOPO-TINN	8	Continuous	0.05	X	삼각망(TIN)
+측량	지형	V-TOPO-BNDY	6	DASHED	0.18		지형 경계
+측량	드론	V-DRON-ORTH	7	Continuous			정사영상
+측량	드론	V-DRON-PCLD	8	Continuous		X	점군
+측량	드론	V-DRON-GCPT	1	Continuous	0.25		지상기준점(GCP)
+측량	드론	V-DRON-AREA	6	DASHED	0.18		촬영·분석 범위
+측량	현황	V-EXST-BLDG	9	Continuous	0.18		기존 건물
+측량	현황	V-EXST-ROAD	9	Continuous	0.18		기존 도로
+측량	현황	V-EXST-WATR	5	Continuous	0.18		하천·수로·저수지
+측량	현황	V-EXST-VEGE	94	Continuous	0.09		수목·식생
+측량	현황	V-EXST-FENC	9	Continuous	0.13		담장·울타리
+측량	현황	V-EXST-UTIL	30	Continuous	0.13		지장물(전주·맨홀 등)
+측량	현황	V-EXST-TEXT	9	Continuous	0.13		현황 문자
+측량	지적·용지	V-PROP-LINE	6	Continuous	0.18		지적 경계
+측량	지적·용지	V-PROP-LOTN	6	Continuous	0.13		지번·지목 문자
+측량	지적·용지	V-PROP-ROWL	1	PHANTOM	0.35		편입 용지 경계
+측량	지적·용지	V-PROP-PROJ	1	DASHDOT	0.50		사업 경계
+토목	도로	C-ROAD-CNTR	1	CENTER	0.18		도로 중심선
+토목	도로	C-ROAD-STAT	1	Continuous	0.13		측점·측점 문자
+토목	도로	C-ROAD-CURV	1	Continuous	0.13		곡선 제원(IP·BC·EC)
+토목	도로	C-ROAD-EDGE	7	Continuous	0.25		도로 경계
+토목	도로	C-ROAD-LANE	7	DASHED	0.13		차선
+토목	도로	C-ROAD-CURB	7	Continuous	0.18		경계석
+토목	도로	C-ROAD-WALK	3	Continuous	0.18		보도
+토목	도로	C-ROAD-PAVE	8	Continuous	0.09		포장 해치
+토목	토공	C-EWRK-CUTL	3	Continuous	0.25		절토 경계(비탈 어깨)
+토목	토공	C-EWRK-FILL	4	Continuous	0.25		성토 경계(비탈 끝)
+토목	토공	C-EWRK-SLOP	3	Continuous	0.09		비탈면 표시선
+토목	토공	C-EWRK-BERM	3	Continuous	0.18		소단
+토목	토공	C-EWRK-GRAD	2	Continuous	0.13		계획고·계획 등고선
+토목	토공	C-EWRK-AREA	8	Continuous	0.05		절·성토 구역 해치
+토목	배수(우수)	C-STRM-PIPE	5	Continuous	0.35		우수관로
+토목	배수(우수)	C-STRM-MHOL	5	Continuous	0.25		우수 맨홀
+토목	배수(우수)	C-STRM-INLT	5	Continuous	0.18		빗물받이
+토목	배수(우수)	C-STRM-DTCH	5	Continuous	0.25		측구·배수로·산마루측구
+토목	배수(우수)	C-STRM-CULV	5	Continuous	0.35		암거·배수 구조물
+토목	배수(우수)	C-STRM-TEXT	5	Continuous	0.13		우수 관로 제원 문자
+토목	오수	C-SSWR-PIPE	6	Continuous	0.35		오수관로
+토목	오수	C-SSWR-MHOL	6	Continuous	0.25		오수 맨홀
+토목	오수	C-SSWR-TEXT	6	Continuous	0.13		오수 관로 제원 문자
+토목	상수	C-WATR-PIPE	4	Continuous	0.35		상수관로
+토목	상수	C-WATR-VALV	4	Continuous	0.18		제수밸브·이토밸브
+토목	상수	C-WATR-HYDR	4	Continuous	0.18		소화전
+토목	상수	C-WATR-TEXT	4	Continuous	0.13		상수 관로 제원 문자
+토목	구조물	C-STRC-RWAL	2	Continuous	0.35		옹벽
+토목	구조물	C-STRC-BLCK	2	Continuous	0.25		보강토·블록 옹벽
+토목	구조물	C-STRC-BRDG	2	Continuous	0.35		교량·박스
+토목	구조물	C-STRC-FNDN	2	HIDDEN	0.18		기초(숨은선)
+토목	종단	C-PROF-GRND	3	Continuous	0.25		종단 지반선
+토목	종단	C-PROF-PLAN	1	Continuous	0.35		종단 계획선
+토목	종단	C-PROF-GRID	8	Continuous	0.09		종단 그리드
+토목	종단	C-PROF-TEXT	7	Continuous	0.13		종단 문자·제원표
+토목	횡단	C-XSEC-GRND	3	Continuous	0.25		횡단 지반선
+토목	횡단	C-XSEC-PLAN	1	Continuous	0.35		횡단 계획선
+토목	횡단	C-XSEC-AREA	8	Continuous	0.05		절·성토 면적 해치
+토목	횡단	C-XSEC-TEXT	7	Continuous	0.13		횡단 문자·면적표
+토목	부지	C-SITE-BNDY	1	DASHDOT	0.50		부지 경계
+토목	부지	C-SITE-LOTS	7	Continuous	0.25		획지·필지 계획선
+토목	부지	C-SITE-FENC	7	Continuous	0.18		울타리·담장 계획
+토목	부지	C-SITE-GATE	7	Continuous	0.18		출입문
+전기	전력	E-POWR-CABL	1	Continuous	0.25		전력 케이블
+전기	전력	E-POWR-CNDT	1	DASHED	0.18		전선관·지중 관로
+전기	전력	E-POWR-HHOL	1	Continuous	0.18		핸드홀·맨홀
+전기	전력	E-POWR-POLE	1	Continuous	0.18		전주
+전기	전력	E-POWR-XFMR	1	Continuous	0.25		변압기·수배전반
+전기	전력	E-POWR-TEXT	1	Continuous	0.13		전기 문자·회로 번호
+전기	접지	E-GRND-COND	3	DASHED	0.18		접지선
+전기	접지	E-GRND-RODS	3	Continuous	0.18		접지봉·접지극
+전기	조명·통신	E-LITE-FIXT	2	Continuous	0.18		조명·가로등
+전기	조명·통신	E-COMM-CABL	5	DASHED	0.18		통신 케이블
+전기	조명·통신	E-COMM-CCTV	5	Continuous	0.18		CCTV·보안 설비
+태양광	어레이	P-ARRY-MODL	4	Continuous	0.13		태양광 모듈
+태양광	어레이	P-ARRY-RACK	8	Continuous	0.18		구조물(가대)
+태양광	어레이	P-ARRY-FNDN	8	HIDDEN	0.13		구조물 기초
+태양광	어레이	P-ARRY-NUMB	2	Continuous	0.13		어레이·스트링 번호
+태양광	어레이	P-ARRY-SHAD	9	Continuous	0.05	X	음영 검토
+태양광	어레이	P-ARRY-SETB	6	DASHED	0.13		이격거리 검토선
+태양광	설비	P-EQPM-INVT	1	Continuous	0.25		인버터
+태양광	설비	P-EQPM-CMBX	1	Continuous	0.25		접속반
+태양광	설비	P-EQPM-ESSS	1	Continuous	0.25		ESS
+태양광	설비	P-EQPM-SWGR	1	Continuous	0.25		수배전반·큐비클
+태양광	설비	P-EQPM-ROOM	7	Continuous	0.25		전기실·관리동
+태양광	배선	P-CABL-DCCB	5	Continuous	0.18		DC 케이블
+태양광	배선	P-CABL-ACCB	1	Continuous	0.18		AC 케이블
+태양광	배선	P-CABL-TRAY	8	Continuous	0.18		케이블 트레이
+태양광	배선	P-CABL-TRNC	8	DASHED	0.18		케이블 트렌치·관로
+태양광	부지	P-SITE-FENC	7	Continuous	0.25		펜스
+태양광	부지	P-SITE-GATE	7	Continuous	0.18		출입문
+태양광	부지	P-SITE-ROAD	8	Continuous	0.18		관리 도로
+태양광	부지	P-SITE-DRAI	5	Continuous	0.18		배수로
+조경	식재	L-PLNT-TREE	3	Continuous	0.18		교목
+조경	식재	L-PLNT-SHRB	3	Continuous	0.13		관목
+조경	식재	L-PLNT-LAWN	94	Continuous	0.05		잔디·초화 해치
+조경	포장·시설	L-HARD-PAVE	8	Continuous	0.13		조경 포장
+조경	포장·시설	L-HARD-FURN	2	Continuous	0.13		조경 시설물
+건축	일반	A-WALL-FULL	7	Continuous	0.35		벽체
+건축	일반	A-COLS-CONC	7	Continuous	0.35		기둥
+건축	일반	A-DOOR-OPEN	2	Continuous	0.18		문
+건축	일반	A-WIND-OPEN	4	Continuous	0.18		창
+건축	일반	A-ROOF-OUTL	3	Continuous	0.25		지붕 외곽
+건축	일반	A-STRS-OUTL	2	Continuous	0.18		계단
